@@ -31,7 +31,7 @@ O objetivo da aplicação é fazer scrapping em um site de cifras musicais e tra
 
 1.Entrar na pasta backend
 
-    npm install
+    npm ci
     
 ### Rodando o backend
 
@@ -43,7 +43,7 @@ O objetivo da aplicação é fazer scrapping em um site de cifras musicais e tra
 
 1.Entrar na pasta frontend
 
-    npm install
+    npm ci
     
 ### Rodando o frontend
 
@@ -58,3 +58,8 @@ O objetivo da aplicação é fazer scrapping em um site de cifras musicais e tra
     
     
     
+
+### Build do frontend
+
+Use Node.js 22.12+ ou 24. Em `frontend/`, rode `npm ci` e `npm run build`.
+O Vite gera `frontend/build/`. Não use as cópias antigas já versionadas: rode `npm ci` e `npm run build` antes de executar ou publicar.
